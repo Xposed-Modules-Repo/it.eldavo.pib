@@ -1,0 +1,2 @@
+Fix Google Play Integrity... by breaking it!
+This Xposed module is designed to reduce keybox usage by disallowing apps to access the Google Play Integrity API.  
