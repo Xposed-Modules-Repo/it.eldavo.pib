@@ -1,7 +1,7 @@
 
 # Play Integrity Break
 
-![pib](pib.jpg)
+![pib](https://raw.githubusercontent.com/Xposed-Modules-Repo/it.eldavo.pib/refs/heads/main/pib.jpg)
 
 Fix Google Play Integrity... by BREAKING it!
 
